@@ -1,0 +1,24 @@
+{
+  "name": "avt-zalo-auto",
+  "version": "1.0.0",
+  "description": "Standalone Zalo Personal Account message sync service for AVT Applicant HRM",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@sentry/node": "^11.22.0",
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "zca-js": "^2.0.0-beta.20"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
