@@ -1,4 +1,4 @@
-# AVT Zalo Auto (`avt-zalo-auto`)
+# Zalo Auto
 
 Dịch vụ độc lập (standalone service) dùng để đồng bộ tin nhắn từ tài khoản Zalo cá nhân, xây dựng trên nền tảng Node.js, TypeScript, Express và thư viện [`zca-js`](https://www.npmjs.com/package/zca-js).
 
